@@ -1,0 +1,12 @@
+{
+  "kelas": [
+    "kawung",
+    "megamendung",
+    "parang"
+  ],
+  "img_size": [
+    150,
+    150
+  ],
+  "akurasi_uji": 0.7857142686843872
+}
